@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of Service — SoloLedger AI</title>
+<meta name="description" content="SoloLedger AI's Terms of Service: license grant, free tier, auto-renewing subscription terms, and disclaimers.">
+<style>
+  :root {
+    --bg: #121212;
+    --surface: #1a1a1a;
+    --surface-alt: #1f1f1f;
+    --border: #2a2a2a;
+    --accent: #10B981;
+    --accent-soft: rgba(16, 185, 129, 0.12);
+    --text-primary: #f2f2f2;
+    --text-secondary: #9ca3af;
+    --max-width: 760px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header.site {
+    border-bottom: 1px solid var(--border);
+    padding: 20px clamp(16px, 5vw, 48px);
+    position: sticky;
+    top: 0;
+    background: rgba(18, 18, 18, 0.9);
+    backdrop-filter: blur(8px);
+    z-index: 10;
+  }
+
+  .site-nav {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--text-primary);
+  }
+
+  .brand-mark {
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+
+  .site-nav .links { display: flex; gap: 20px; font-size: 14px; }
+  .site-nav .links a.current { color: var(--text-primary); font-weight: 600; }
+
+  main {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: clamp(24px, 6vw, 56px) clamp(16px, 5vw, 48px) 80px;
+  }
+
+  .doc-header { margin-bottom: 36px; }
+
+  h1 {
+    font-size: clamp(28px, 5vw, 36px);
+    margin: 0 0 12px;
+    letter-spacing: -0.01em;
+  }
+
+  .meta-badges {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 12.5px;
+    font-weight: 600;
+  }
+
+  .intro-callout {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin: 28px 0;
+  }
+  .intro-callout p { margin: 0; }
+
+  h2 {
+    font-size: 21px;
+    margin: 44px 0 14px;
+    color: var(--text-primary);
+    border-top: 1px solid var(--border);
+    padding-top: 24px;
+  }
+
+  .intro-callout + h2 { border-top: none; padding-top: 0; }
+
+  p { color: var(--text-primary); margin: 0 0 16px; }
+  p.lede { color: var(--text-secondary); }
+
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 8px; color: var(--text-primary); }
+
+  strong { color: var(--text-primary); font-weight: 700; }
+
+  code {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-family: "SF Mono", SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 0.88em;
+    color: var(--accent);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 20px;
+    font-size: 14.5px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  thead th {
+    background: var(--surface-alt);
+    color: var(--accent);
+    text-align: left;
+    padding: 12px 14px;
+    font-weight: 600;
+    border-bottom: 1px solid var(--border);
+  }
+
+  tbody td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-primary);
+    vertical-align: top;
+  }
+
+  tbody tr:last-child td { border-bottom: none; }
+
+  @media (max-width: 640px) {
+    table, thead, tbody, th, td, tr { display: block; }
+    thead { display: none; }
+    tbody tr {
+      border-bottom: 1px solid var(--border);
+      padding: 12px 14px;
+    }
+    tbody tr:last-child { border-bottom: none; }
+    tbody td {
+      border-bottom: none;
+      padding: 4px 0;
+    }
+    tbody td::before {
+      content: attr(data-label);
+      display: block;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+  }
+
+  .disclaimer {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    font-size: 14px;
+    letter-spacing: 0.01em;
+    color: var(--text-secondary);
+    margin: 0 0 16px;
+  }
+
+  .see-also {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 14.5px;
+  }
+
+  footer.site {
+    border-top: 1px solid var(--border);
+    padding: 28px clamp(16px, 5vw, 48px) 40px;
+    color: var(--text-secondary);
+    font-size: 13.5px;
+  }
+
+  footer.site .footer-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  footer.site a { color: var(--text-secondary); }
+  footer.site a:hover { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="site-nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      SoloLedger AI
+    </a>
+    <nav class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html" class="current">Terms of Service</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="doc-header">
+    <h1>Terms of Service</h1>
+    <p class="lede">SoloLedger AI — offline-first receipt &amp; tax tracker</p>
+    <div class="meta-badges">
+      <span class="badge">Effective: August 17, 2026</span>
+      <span class="badge">Last Updated: August 17, 2026</span>
+    </div>
+  </div>
+
+  <div class="intro-callout">
+    <p>These Terms of Service ("Terms") are a binding agreement between you and the developer of SoloLedger AI ("we," "us," "the App") governing your use of the App. By downloading, installing, or using SoloLedger AI, you agree to these Terms. If you do not agree, do not use the App.</p>
+  </div>
+
+  <h2>1. License Grant (EULA)</h2>
+  <p>Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to download, install, and use SoloLedger AI on devices you own or control, solely for your personal or business record-keeping purposes. This license does not permit you to:</p>
+  <ul>
+    <li>Reverse engineer, decompile, or disassemble the App, except to the extent applicable law expressly permits;</li>
+    <li>Resell, sublicense, rent, or lease the App;</li>
+    <li>Use the App for any unlawful purpose or in violation of any applicable tax, financial, or recordkeeping regulation;</li>
+    <li>Remove or obscure any proprietary notices in the App.</li>
+  </ul>
+
+  <h2>2. The App Is a Tool, Not Tax or Financial Advice</h2>
+  <p>SoloLedger AI extracts, categorizes, and totals receipt data, and estimates potential tax deductions using simple, fixed per-category deduction-rate assumptions. <strong>This is a convenience calculation, not tax advice.</strong> Estimated tax savings figures are approximations only and do not account for your specific tax situation, filing status, jurisdiction, or applicable law. You are solely responsible for verifying all figures and consulting a qualified CPA, tax preparer, or attorney before relying on any data from the App for a tax filing or financial decision. OCR text extraction may contain errors; you are responsible for reviewing and correcting extracted receipt fields (as the App's Verify/Edit step allows) before relying on them.</p>
+
+  <h2>3. Your Data</h2>
+  <p>All receipt images, extracted data, and ledger records are stored locally on your device, as described in our <a href="privacy.html">Privacy Policy</a>. You are solely responsible for backing up your device; we have no server-side copy of your data and cannot recover it if your device is lost, damaged, or its local storage is cleared or the App is uninstalled.</p>
+
+  <h2>4. Free Tier</h2>
+  <p>New users may scan and save up to <strong>three (3) receipts</strong> at no charge and without providing payment information ("Free Tier"). Once your saved receipt count reaches the Free Tier limit, further receipt scanning requires an active SoloLedger Pro subscription ("Pro"). Receipts already saved during the Free Tier remain fully accessible, editable, and exportable regardless of subscription status — the limit governs new scans only, not access to previously saved data.</p>
+
+  <h2>5. Subscriptions (Auto-Renewing)</h2>
+  <p>SoloLedger Pro is offered as an auto-renewing subscription through the Apple App Store or Google Play Store (as applicable to your device), via RevenueCat (<code>purchases_flutter</code>) as our subscription management provider. Currently offered plans:</p>
+  <table>
+    <thead>
+      <tr><th>Plan</th><th>Price</th><th>Trial</th></tr>
+    </thead>
+    <tbody>
+      <tr><td data-label="Plan">Weekly</td><td data-label="Price">$6.99 / week</td><td data-label="Trial">3-day free trial</td></tr>
+      <tr><td data-label="Plan">Annual</td><td data-label="Price">$59.99 / year</td><td data-label="Trial">—</td></tr>
+    </tbody>
+  </table>
+  <p>Pricing is subject to change; any price change will be presented to you for acceptance before it applies to your subscription, consistent with Apple/Google platform requirements. Prices shown are in USD for the US storefront and may vary by region per platform localization.</p>
+  <p><strong>Auto-renewal.</strong> Your subscription automatically renews for the same term unless you cancel at least 24 hours before the end of the current billing period. Your account will be charged for renewal within 24 hours prior to the end of the current period, at the then-current price.</p>
+  <p><strong>Free trial.</strong> If a free trial is offered (currently: 3 days on the Weekly plan), payment will be charged to your Apple ID or Google Play account at the end of the trial period unless you cancel at least 24 hours before the trial ends. Any unused portion of a free trial is forfeited when you purchase a subscription, where applicable.</p>
+  <p><strong>Cancellation.</strong> You may cancel your subscription at any time via your device's platform subscription settings (App Store: Settings → [your name] → Subscriptions; Google Play: Play Store → Menu → Subscriptions). Cancellation takes effect at the end of the current billing period; we do not provide partial refunds for unused time within a period, except where required by applicable law or platform policy.</p>
+  <p><strong>Billing and refunds.</strong> All payments are processed by Apple or Google, not by us. Billing disputes and refund requests are handled per Apple's or Google's respective refund policies — we do not have the ability to directly process refunds on their platforms.</p>
+  <p><strong>Restoring purchases.</strong> If you reinstall the App or switch devices, use the in-app "Restore Purchases" action to reapply an existing active subscription tied to your Apple ID / Google account, at no additional charge.</p>
+
+  <h2>6. Changes to the App</h2>
+  <p>We may update, modify, or discontinue features of the App at any time. We will make reasonable efforts to avoid degrading functionality you have already paid for during an active subscription period.</p>
+
+  <h2>7. Termination</h2>
+  <p>We may suspend or terminate your license to use the App if you violate these Terms. You may stop using the App and uninstall it at any time; uninstalling does not automatically cancel an active platform subscription, which must be canceled separately via App Store/Google Play subscription settings as described in Section 5.</p>
+
+  <h2>8. Disclaimer of Warranties</h2>
+  <div class="disclaimer">THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. WE DO NOT WARRANT THAT OCR EXTRACTION WILL BE ERROR-FREE OR THAT ANY ESTIMATED TAX FIGURE IS ACCURATE OR SUITABLE FOR YOUR ACTUAL TAX FILING.</div>
+
+  <h2>9. Limitation of Liability</h2>
+  <div class="disclaimer">TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOSS OF DATA, LOSS OF PROFITS, OR TAX PENALTIES ARISING FROM YOUR USE OF OR RELIANCE ON THE APP, INCLUDING ANY DATA LOSS RESULTING FROM DEVICE LOSS, DAMAGE, OR APP UNINSTALLATION, GIVEN THAT ALL DATA IS STORED LOCALLY WITH NO SERVER-SIDE BACKUP.</div>
+
+  <h2>10. Governing Law</h2>
+  <p>These Terms are governed by the laws of the jurisdiction in which the developer is established, without regard to conflict-of-law principles, except where mandatory consumer-protection law in your jurisdiction provides otherwise.</p>
+
+  <h2>11. Changes to These Terms</h2>
+  <p>We may update these Terms from time to time. Material changes will be reflected by an updated "Last Updated" date above. Continued use of the App after changes take effect constitutes acceptance of the revised Terms.</p>
+
+  <h2>12. Contact</h2>
+  <p>Questions about these Terms can be directed to the developer contact listed on the App's App Store / Google Play Store listing page.</p>
+
+  <p class="see-also">See also: <a href="privacy.html">Privacy Policy</a></p>
+</main>
+
+<footer class="site">
+  <div class="footer-inner">
+    <span>© 2026 SoloLedger AI. All rights reserved.</span>
+    <span><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

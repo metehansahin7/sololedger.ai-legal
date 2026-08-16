@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — SoloLedger AI</title>
+<meta name="description" content="SoloLedger AI's zero-data-collection privacy policy: 100% on-device OCR and storage, no receipt data ever leaves your phone.">
+<style>
+  :root {
+    --bg: #121212;
+    --surface: #1a1a1a;
+    --surface-alt: #1f1f1f;
+    --border: #2a2a2a;
+    --accent: #10B981;
+    --accent-soft: rgba(16, 185, 129, 0.12);
+    --text-primary: #f2f2f2;
+    --text-secondary: #9ca3af;
+    --max-width: 760px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header.site {
+    border-bottom: 1px solid var(--border);
+    padding: 20px clamp(16px, 5vw, 48px);
+    position: sticky;
+    top: 0;
+    background: rgba(18, 18, 18, 0.9);
+    backdrop-filter: blur(8px);
+    z-index: 10;
+  }
+
+  .site-nav {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--text-primary);
+  }
+
+  .brand-mark {
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+
+  .site-nav .links { display: flex; gap: 20px; font-size: 14px; }
+  .site-nav .links a.current { color: var(--text-primary); font-weight: 600; }
+
+  main {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: clamp(24px, 6vw, 56px) clamp(16px, 5vw, 48px) 80px;
+  }
+
+  .doc-header { margin-bottom: 36px; }
+
+  h1 {
+    font-size: clamp(28px, 5vw, 36px);
+    margin: 0 0 12px;
+    letter-spacing: -0.01em;
+  }
+
+  .meta-badges {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 12.5px;
+    font-weight: 600;
+  }
+
+  .pledge-callout {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin: 28px 0;
+  }
+
+  .pledge-callout p { margin: 0 0 12px; }
+  .pledge-callout p:last-child { margin-bottom: 0; }
+
+  h2 {
+    font-size: 21px;
+    margin: 44px 0 14px;
+    padding-top: 4px;
+    color: var(--text-primary);
+    border-top: 1px solid var(--border);
+    padding-top: 24px;
+  }
+
+  section:first-of-type h2:first-child,
+  .pledge-callout + h2 { border-top: none; padding-top: 0; }
+
+  p { color: var(--text-primary); margin: 0 0 16px; }
+  p.lede { color: var(--text-secondary); }
+
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 8px; color: var(--text-primary); }
+
+  strong { color: var(--text-primary); font-weight: 700; }
+
+  code {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-family: "SF Mono", SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 0.88em;
+    color: var(--accent);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 20px;
+    font-size: 14.5px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  thead th {
+    background: var(--surface-alt);
+    color: var(--accent);
+    text-align: left;
+    padding: 12px 14px;
+    font-weight: 600;
+    border-bottom: 1px solid var(--border);
+  }
+
+  tbody td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-primary);
+    vertical-align: top;
+  }
+
+  tbody tr:last-child td { border-bottom: none; }
+
+  @media (max-width: 640px) {
+    table, thead, tbody, th, td, tr { display: block; }
+    thead { display: none; }
+    tbody tr {
+      border-bottom: 1px solid var(--border);
+      padding: 12px 14px;
+    }
+    tbody tr:last-child { border-bottom: none; }
+    tbody td {
+      border-bottom: none;
+      padding: 4px 0;
+    }
+    tbody td::before {
+      content: attr(data-label);
+      display: block;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+  }
+
+  footer.site {
+    border-top: 1px solid var(--border);
+    padding: 28px clamp(16px, 5vw, 48px) 40px;
+    color: var(--text-secondary);
+    font-size: 13.5px;
+  }
+
+  footer.site .footer-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  footer.site a { color: var(--text-secondary); }
+  footer.site a:hover { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="site-nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      SoloLedger AI
+    </a>
+    <nav class="links">
+      <a href="privacy.html" class="current">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="doc-header">
+    <h1>Privacy Policy</h1>
+    <p class="lede">SoloLedger AI — offline-first receipt &amp; tax tracker</p>
+    <div class="meta-badges">
+      <span class="badge">Effective: August 17, 2026</span>
+      <span class="badge">Last Updated: August 17, 2026</span>
+    </div>
+  </div>
+
+  <div class="pledge-callout">
+    <p><strong>Our Pledge: Zero Data Collection.</strong> SoloLedger AI is built on a simple principle: your receipts and financial data are yours, and yours alone. We do not collect, transmit, store, or have any access to your receipt images, extracted receipt data, or ledger contents. There is no server that receives this information — because we don't operate one for this purpose.</p>
+    <p>This is not a policy choice we could reverse with a settings toggle — it is architectural. SoloLedger AI is built offline-first: every feature that touches your financial data runs entirely on your device.</p>
+  </div>
+
+  <h2>What Happens On Your Device (and Only On Your Device)</h2>
+  <table>
+    <thead>
+      <tr><th>Function</th><th>Technology</th><th>Where it runs</th></tr>
+    </thead>
+    <tbody>
+      <tr><td data-label="Function">Receipt photo capture</td><td data-label="Technology">Device camera / photo library</td><td data-label="Where it runs">On-device</td></tr>
+      <tr><td data-label="Function">Text extraction (OCR)</td><td data-label="Technology">Google ML Kit Text Recognition</td><td data-label="Where it runs">100% on-device, no network call</td></tr>
+      <tr><td data-label="Function">Merchant/amount/date/tax parsing</td><td data-label="Technology">Local regex engine, running in a background isolate</td><td data-label="Where it runs">100% on-device</td></tr>
+      <tr><td data-label="Function">Receipt storage &amp; ledger</td><td data-label="Technology">Drift (SQLite) local database</td><td data-label="Where it runs">100% on-device, encrypted at rest by the OS</td></tr>
+      <tr><td data-label="Function">PDF / CSV report generation</td><td data-label="Technology">Local <code>pdf</code>/<code>csv</code> libraries</td><td data-label="Where it runs">100% on-device</td></tr>
+      <tr><td data-label="Function">Report sharing (optional, user-initiated)</td><td data-label="Technology">OS share sheet</td><td data-label="Where it runs">Only when you explicitly tap "Share" — you choose the destination</td></tr>
+    </tbody>
+  </table>
+  <p>Google ML Kit's on-device text recognition model runs entirely in your device's local processing (no image or text is sent to Google or any other server for this feature). No receipt photo, extracted text, or ledger entry is ever transmitted off your device as part of normal app operation.</p>
+
+  <h2>Data We Do Not Collect</h2>
+  <p>We do not collect, and have no access to:</p>
+  <ul>
+    <li>Receipt photos or scanned images</li>
+    <li>Merchant names, amounts, dates, or tax figures extracted from receipts</li>
+    <li>Your ledger, categories, spending totals, or exported reports</li>
+    <li>Your location, contacts, or device identifiers for advertising purposes</li>
+    <li>Any browsing or usage analytics tied to your financial data</li>
+  </ul>
+
+  <h2>Data That Is Processed for App Functionality</h2>
+  <p>A small amount of data is necessary to operate optional, non-financial features of the app:</p>
+  <ul>
+    <li><strong>Subscription status.</strong> Purchases and free-trial eligibility are processed by RevenueCat (<code>purchases_flutter</code>), our subscription management provider, and the platform billing system (Apple App Store / Google Play). This exchange is limited to subscription/entitlement status (e.g., "is this device entitled to Pro features?") and standard purchase receipt validation — it does not include your receipt data, ledger contents, or exported reports. See RevenueCat's own privacy policy for how they process billing data on our behalf.</li>
+    <li><strong>Local app preferences.</strong> A small on-device preference flag (e.g., whether you've completed onboarding) is stored locally via <code>shared_preferences</code> and never leaves your device.</li>
+  </ul>
+
+  <h2>No Account Required</h2>
+  <p>SoloLedger AI does not require you to create an account, provide an email address, or sign in to use any core feature — receipt scanning, OCR extraction, categorization, the ledger, and PDF/CSV export all work fully offline with zero connectivity, from first launch.</p>
+
+  <h2>Third-Party Services</h2>
+  <table>
+    <thead>
+      <tr><th>Service</th><th>Purpose</th><th>Data shared</th></tr>
+    </thead>
+    <tbody>
+      <tr><td data-label="Service">Google ML Kit</td><td data-label="Purpose">On-device OCR text recognition</td><td data-label="Data shared">None — processing is local to the device</td></tr>
+      <tr><td data-label="Service">RevenueCat (<code>purchases_flutter</code>)</td><td data-label="Purpose">Subscription/entitlement management</td><td data-label="Data shared">Purchase/entitlement status only, no financial data</td></tr>
+      <tr><td data-label="Service">Apple App Store / Google Play Billing</td><td data-label="Purpose">Payment processing</td><td data-label="Data shared">Handled entirely by Apple/Google under their own privacy policies; we never see your payment details</td></tr>
+    </tbody>
+  </table>
+  <p>We do not use third-party analytics SDKs, advertising SDKs, or crash reporting services that transmit receipt or ledger data.</p>
+
+  <h2>Data Retention &amp; Deletion</h2>
+  <p>Because all financial data lives exclusively in your device's local Drift (SQLite) database, you control its retention completely:</p>
+  <ul>
+    <li>Deleting a receipt in-app permanently removes it from the local database.</li>
+    <li>Uninstalling the app permanently removes the entire local database and all receipt/ledger data with it — there is no server-side copy to request deletion of, because none exists.</li>
+  </ul>
+
+  <h2>Children's Privacy</h2>
+  <p>SoloLedger AI is a financial/business tool intended for freelancers, solopreneurs, and independent contractors, and is not directed at children under 13. We do not knowingly collect data from children, consistent with the zero-data-collection design described above.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>If this policy changes — for example, if a future optional cloud-sync feature is introduced — we will update this document, revise the "Last Updated" date above, and clearly disclose any new data flows before they are enabled, with an explicit opt-in rather than a default-on change.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be directed to the developer contact listed on the app's App Store / Google Play Store listing page.</p>
+</main>
+
+<footer class="site">
+  <div class="footer-inner">
+    <span>© 2026 SoloLedger AI. All rights reserved.</span>
+    <span><a href="index.html">Home</a> · <a href="terms.html">Terms of Service</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
